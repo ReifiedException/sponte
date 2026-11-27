@@ -1,0 +1,1149 @@
+# Russian product vocabulary — hand-picked per language, not translated
+# word for word. Source of truth: design/board-prototype-v2.jsx.
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "My board"
+msgstr "Моя доска"
+
+msgid "demo data"
+msgstr "демо-данные"
+
+msgid "%{weekday}, %{month} %{day}"
+msgstr "%{weekday}, %{day} %{month}"
+
+msgid "Doing"
+msgstr "Делаю"
+
+msgid "Waiting"
+msgstr "Жду"
+
+msgid "Asked to join"
+msgstr "Просят войти"
+
+msgid "Watching"
+msgstr "Наблюдаю"
+
+msgid "You're not working in any task right now"
+msgstr "Сейчас вы ни в одной задаче не работаете"
+
+msgid "Links"
+msgstr "Связи"
+
+msgid "What happened"
+msgstr "Что происходило"
+
+msgid "Will use the result of:"
+msgstr "Здесь пригодится результат:"
+
+msgid "The result will come in handy in:"
+msgstr "Результат пригодится в:"
+
+msgid "Can't be completed until this is done:"
+msgstr "Не завершить, пока не готова:"
+
+msgid "This task is needed for:"
+msgstr "Эта задача нужна для:"
+
+msgid "Will use the result of a task you're not in"
+msgstr "Здесь пригодится результат задачи, к которой вы не причастны"
+
+msgid "The result will come in handy in a task you're not in"
+msgstr "Результат пригодится в задаче, к которой вы не причастны"
+
+msgid "Can't be completed until a task you're not in is done"
+msgstr "Не завершить, пока не готова задача, к которой вы не причастны"
+
+msgid "This task is needed for a task you're not in"
+msgstr "Эта задача нужна для задачи, к которой вы не причастны"
+
+msgid "outside your circle"
+msgstr "вне вашего круга"
+
+msgid "They also see this task"
+msgstr "Задачу также видят"
+
+msgid "no longer in the task"
+msgstr "уже не в задаче"
+
+msgid "invited — no answer yet"
+msgstr "приглашение без ответа"
+
+msgid "declined the invitation"
+msgstr "приглашение отклонено"
+
+msgid "passed the invitation on"
+msgstr "приглашение передано дальше"
+
+msgid "Files"
+msgstr "Файлы"
+
+msgid "Attach a file…"
+msgstr "Прикрепить файл…"
+
+msgid "Attach"
+msgstr "Прикрепить"
+
+msgid "Remove the file"
+msgstr "Убрать файл"
+
+msgid "%{size} MB"
+msgstr "%{size} МБ"
+
+msgid "%{size} KB"
+msgstr "%{size} КБ"
+
+msgid "%{size} B"
+msgstr "%{size} Б"
+
+msgid "The file is too big — the limit is %{limit} MB."
+msgstr "Файл слишком большой — предел %{limit} МБ."
+
+msgid "Your files already take %{used} of %{limit} MB — remove some to attach more."
+msgstr "Ваши файлы уже занимают %{used} из %{limit} МБ — уберите лишние, чтобы прикрепить ещё."
+
+msgid "The file is already gone."
+msgstr "Файл уже убран."
+
+msgctxt "they"
+msgid "attached a file: “%{name}”"
+msgstr "прикрепляет файл: «%{name}»"
+
+msgctxt "you"
+msgid "attached a file: “%{name}”"
+msgstr "прикрепляете файл: «%{name}»"
+
+msgctxt "they"
+msgid "removed the file “%{name}”"
+msgstr "убирает файл «%{name}»"
+
+msgctxt "you"
+msgid "removed the file “%{name}”"
+msgstr "убираете файл «%{name}»"
+
+msgctxt "they"
+msgid "removed a file"
+msgstr "убирает файл"
+
+msgctxt "you"
+msgid "removed a file"
+msgstr "убираете файл"
+
+msgid "You"
+msgstr "Вы"
+
+msgctxt "they"
+msgid "created the task"
+msgstr "создаёт задачу"
+
+msgctxt "you"
+msgid "created the task"
+msgstr "создаёте задачу"
+
+msgctxt "they"
+msgid "changed the title: “%{title}”"
+msgstr "изменяет название: «%{title}»"
+
+msgctxt "you"
+msgid "changed the title: “%{title}”"
+msgstr "изменяете название: «%{title}»"
+
+msgctxt "they"
+msgid "updated the description"
+msgstr "обновляет описание"
+
+msgctxt "you"
+msgid "updated the description"
+msgstr "обновляете описание"
+
+msgctxt "they"
+msgid "stepped in"
+msgstr "входит в задачу"
+
+msgctxt "you"
+msgid "stepped in"
+msgstr "входите в задачу"
+
+msgctxt "they"
+msgid "started watching the task"
+msgstr "начинает наблюдать за задачей"
+
+msgctxt "you"
+msgid "started watching the task"
+msgstr "начинаете наблюдать за задачей"
+
+msgctxt "they"
+msgid "my part is done — stepped out"
+msgstr "моя часть закончена — выходит из задачи"
+
+msgctxt "you"
+msgid "my part is done — stepped out"
+msgstr "моя часть закончена — выходите из задачи"
+
+msgctxt "they"
+msgid "got back to work"
+msgstr "возвращается к работе"
+
+msgctxt "you"
+msgid "got back to work"
+msgstr "возвращаетесь к работе"
+
+msgctxt "they"
+msgid "stayed on as a watcher"
+msgstr "остаётся наблюдателем"
+
+msgctxt "you"
+msgid "stayed on as a watcher"
+msgstr "остаётесь наблюдателем"
+
+msgctxt "they"
+msgid "invited %{name}"
+msgstr "приглашает %{name}"
+
+msgctxt "you"
+msgid "invited %{name}"
+msgstr "приглашаете %{name}"
+
+msgctxt "they"
+msgid "accepted the invitation"
+msgstr "принимает приглашение"
+
+msgctxt "you"
+msgid "accepted the invitation"
+msgstr "принимаете приглашение"
+
+msgctxt "they"
+msgid "declined the invitation"
+msgstr "отклоняет приглашение"
+
+msgctxt "you"
+msgid "declined the invitation"
+msgstr "отклоняете приглашение"
+
+msgctxt "they"
+msgid "redirected the invitation to %{name}"
+msgstr "переадресует приглашение: %{name}"
+
+msgctxt "you"
+msgid "redirected the invitation to %{name}"
+msgstr "переадресуете приглашение: %{name}"
+
+msgctxt "they"
+msgid "declared a wait: %{what}"
+msgstr "объявляет ожидание: %{what}"
+
+msgctxt "you"
+msgid "declared a wait: %{what}"
+msgstr "объявляете ожидание: %{what}"
+
+msgctxt "they"
+msgid "closed the wait"
+msgstr "закрывает ожидание"
+
+msgctxt "you"
+msgid "closed the wait"
+msgstr "закрываете ожидание"
+
+msgctxt "they"
+msgid "noted ~%{time}: %{note}"
+msgstr "отмечает ~%{time}: %{note}"
+
+msgctxt "you"
+msgid "noted ~%{time}: %{note}"
+msgstr "отмечаете ~%{time}: %{note}"
+
+msgctxt "they"
+msgid "noted ~%{time} of work"
+msgstr "отмечает ~%{time} работы"
+
+msgctxt "you"
+msgid "noted ~%{time} of work"
+msgstr "отмечаете ~%{time} работы"
+
+msgid "%{count}h"
+msgstr "%{count} ч"
+
+msgid "%{count} min"
+msgstr "%{count} мин"
+
+msgid "some time"
+msgstr "немного времени"
+
+msgctxt "they"
+msgid "corrected the noted time"
+msgstr "исправляет отметку времени"
+
+msgctxt "you"
+msgid "corrected the noted time"
+msgstr "исправляете отметку времени"
+
+msgctxt "they"
+msgid "commented: “%{text}”"
+msgstr "комментирует: «%{text}»"
+
+msgctxt "you"
+msgid "commented: “%{text}”"
+msgstr "комментируете: «%{text}»"
+
+msgid "revised their entry"
+msgstr "поправляет свою запись"
+
+msgid "revised your entry"
+msgstr "поправляете свою запись"
+
+msgid "hid their entry: %{reason}"
+msgstr "скрывает свою запись: %{reason}"
+
+msgid "hid your entry: %{reason}"
+msgstr "скрываете свою запись: %{reason}"
+
+msgid "hidden %{when}: %{reason}"
+msgstr "скрыто %{when}: %{reason}"
+
+msgid "(edited)"
+msgstr "(изменено)"
+
+msgctxt "they"
+msgid "extended the task: “%{text}”"
+msgstr "дополняет задачу: «%{text}»"
+
+msgctxt "you"
+msgid "extended the task: “%{text}”"
+msgstr "дополняете задачу: «%{text}»"
+
+msgctxt "they"
+msgid "linked this task with “%{title}”"
+msgstr "связывает задачу с «%{title}»"
+
+msgctxt "you"
+msgid "linked this task with “%{title}”"
+msgstr "связываете задачу с «%{title}»"
+
+msgctxt "they"
+msgid "linked this task with another one"
+msgstr "связывает задачу с другой"
+
+msgctxt "you"
+msgid "linked this task with another one"
+msgstr "связываете задачу с другой"
+
+msgctxt "they"
+msgid "removed the link with “%{title}”"
+msgstr "убирает связь с «%{title}»"
+
+msgctxt "you"
+msgid "removed the link with “%{title}”"
+msgstr "убираете связь с «%{title}»"
+
+msgctxt "they"
+msgid "removed a link"
+msgstr "убирает связь"
+
+msgctxt "you"
+msgid "removed a link"
+msgstr "убираете связь"
+
+msgctxt "they"
+msgid "completed the task"
+msgstr "завершает задачу"
+
+msgctxt "you"
+msgid "completed the task"
+msgstr "завершаете задачу"
+
+msgctxt "they"
+msgid "reopened the task: %{reason}"
+msgstr "переоткрывает задачу: %{reason}"
+
+msgctxt "you"
+msgid "reopened the task: %{reason}"
+msgstr "переоткрываете задачу: %{reason}"
+
+msgctxt "they"
+msgid "put the task in the archive"
+msgstr "убирает задачу в архив"
+
+msgctxt "you"
+msgid "put the task in the archive"
+msgstr "убираете задачу в архив"
+
+msgid "I'm waiting on…"
+msgstr "Скажу, чего жду…"
+
+msgid "My part is done"
+msgstr "Моя часть закончена"
+
+msgid "Complete the task"
+msgstr "Завершить задачу"
+
+msgid "What are you waiting on? e.g. a reply from accounting"
+msgstr "Чего вы ждёте? Например: ответа от бухгалтерии"
+
+msgid "Declare"
+msgstr "Объявить"
+
+msgid "Waiting on someone here? (optional)"
+msgstr "На кого-то из задачи? (необязательно)"
+
+msgid "Got it: %{what}"
+msgstr "Дождался: %{what}"
+
+msgid "Reopen…"
+msgstr "Переоткрыть…"
+
+msgid "Reopen"
+msgstr "Переоткрыть"
+
+msgid "Reason — required"
+msgstr "Причина переоткрытия — обязательна"
+
+msgid "Answer on your board: %{url}"
+msgstr "Ответить можно на доске: %{url}"
+
+msgid "Sponte: task reopened — %{title}"
+msgstr "Sponte: задача переоткрыта — %{title}"
+
+msgid "Sponte: what happened over the day"
+msgstr "Sponte: что происходило за день"
+
+msgid "What moved:"
+msgstr "Что сдвинулось:"
+
+msgid "No movement:"
+msgstr "Без движения:"
+
+msgid "New task…"
+msgstr "Новая задача…"
+
+msgid "What needs to come out of it?"
+msgstr "Что нужно получить?"
+
+msgid "Details for the people who'll step in"
+msgstr "Подробности для тех, кто войдёт"
+
+msgid "Create"
+msgstr "Создать"
+
+msgid "Invite…"
+msgstr "Пригласить…"
+
+msgid "Invite"
+msgstr "Пригласить"
+
+msgid "Why this person? Scope and timing in a couple of words"
+msgstr "Зачем именно этот человек? Объём и сроки — парой слов"
+
+msgid "No one to invite: everyone is already in or invited."
+msgstr "Некого пригласить: все уже в задаче или приглашены."
+
+msgid "Comment…"
+msgstr "Прокомментировать…"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "What do you want to say? e.g. a summary of the vendor call"
+msgstr "Что хотите сказать? Например: итог звонка с вендором"
+
+msgid "Your wait is visible to everyone in the task"
+msgstr "Ожидание видно всем участникам"
+
+msgid "Wait closed — you're back at work"
+msgstr "Ожидание закрыто — вы снова работаете"
+
+msgid "Your part is done. You stayed on as a watcher"
+msgstr "Ваша часть закончена. Вы остались наблюдателем"
+
+msgid "Task completed. The others will see it"
+msgstr "Задача завершена. Остальные участники это увидят"
+
+msgid "Task reopened. You did not automatically become active"
+msgstr "Задача переоткрыта. Вы не стали активным участником автоматически"
+
+msgid "Can't complete this yet: a task this one needs isn't finished."
+msgstr "Пока завершить не получится: не готова задача, без которой эта не закрывается."
+
+msgid "The wait is already closed."
+msgstr "Это ожидание уже закрыто."
+
+msgid "No declared waits"
+msgstr "Объявленных ожиданий нет"
+
+msgid "No new invitations"
+msgstr "Новых приглашений нет"
+
+msgid "You're not watching anything"
+msgstr "Вы ни за чем не наблюдаете"
+
+msgid "No statuses. Everything you see is derived from what people did."
+msgstr "Никаких статусов. Всё, что вы видите, выведено из действий людей."
+
+msgid "← My board"
+msgstr "← Моя доска"
+
+msgid "moving"
+msgstr "движется"
+
+msgid "waiting — reasons visible"
+msgstr "стоит — причины видны"
+
+msgid "cooling"
+msgstr "остывает"
+
+msgid "cold"
+msgstr "остыла"
+
+msgid "completed"
+msgstr "завершена"
+
+msgid "%{count} working"
+msgid_plural "%{count} working"
+msgstr[0] "%{count} работает"
+msgstr[1] "%{count} работают"
+msgstr[2] "%{count} работают"
+
+msgid "%{count} waiting"
+msgid_plural "%{count} waiting"
+msgstr[0] "%{count} ждёт"
+msgstr[1] "%{count} ждут"
+msgstr[2] "%{count} ждут"
+
+msgid "no active participants"
+msgstr "активных участников нет"
+
+msgid "activity %{age}"
+msgstr "активность %{age}"
+
+msgid "task completed"
+msgstr "задача завершена"
+
+msgid "%{name} is waiting for you"
+msgstr "%{name} ждёт вас"
+
+msgid "Who's in"
+msgstr "Кто в задаче"
+
+msgid "working"
+msgstr "работает"
+
+msgid "watching"
+msgstr "наблюдает"
+
+msgid "waiting on %{what} · %{duration}"
+msgstr "ждёт: %{what} · %{duration}"
+
+msgid "%{title} · waiting for %{duration}"
+msgstr "%{title} · ждёте %{duration}"
+
+msgid "%{name} invites you into a task"
+msgstr "%{name} приглашает вас в задачу"
+
+msgid "Requester: %{name} — watching"
+msgstr "Заказчик: %{name} — наблюдает"
+
+msgid "Step in"
+msgstr "Войти в задачу"
+
+msgid "Decline"
+msgstr "Отклонить"
+
+msgid "Redirect"
+msgstr "Переадресовать"
+
+msgid "To:"
+msgstr "Кому:"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "You're in — the task is under Doing"
+msgstr "Вы вошли — задача в зоне «Делаю»"
+
+msgid "Invitation declined — %{name} will see that"
+msgstr "Приглашение отклонено — %{name} это увидит"
+
+msgid "Invitation redirected to %{name}"
+msgstr "Приглашение переадресовано: %{name}"
+
+msgid "just now"
+msgstr "только что"
+
+msgid "yesterday"
+msgstr "вчера"
+
+msgid "%{count}h ago"
+msgid_plural "%{count}h ago"
+msgstr[0] "%{count} ч назад"
+msgstr[1] "%{count} ч назад"
+msgstr[2] "%{count} ч назад"
+
+msgid "%{count} day ago"
+msgid_plural "%{count} days ago"
+msgstr[0] "%{count} день назад"
+msgstr[1] "%{count} дня назад"
+msgstr[2] "%{count} дней назад"
+
+msgid "since today"
+msgstr "с сегодня"
+
+msgid "%{count} day"
+msgid_plural "%{count} days"
+msgstr[0] "%{count} день"
+msgstr[1] "%{count} дня"
+msgstr[2] "%{count} дней"
+
+msgid "Someone just changed the task. Take a look and try again."
+msgstr "Кто-то только что изменил задачу. Взгляните и попробуйте ещё раз."
+
+msgid "You can't do this in the task right now."
+msgstr "Сейчас вам это действие недоступно."
+
+msgid "This invitation has already been answered."
+msgstr "На это приглашение уже ответили."
+
+msgid "That didn't work."
+msgstr "Не получилось."
+
+msgid "Monday"
+msgstr "понедельник"
+
+msgid "Tuesday"
+msgstr "вторник"
+
+msgid "Wednesday"
+msgstr "среда"
+
+msgid "Thursday"
+msgstr "четверг"
+
+msgid "Friday"
+msgstr "пятница"
+
+msgid "Saturday"
+msgstr "суббота"
+
+msgid "Sunday"
+msgstr "воскресенье"
+
+msgid "January"
+msgstr "января"
+
+msgid "February"
+msgstr "февраля"
+
+msgid "March"
+msgstr "марта"
+
+msgid "April"
+msgstr "апреля"
+
+msgid "May"
+msgstr "мая"
+
+msgid "June"
+msgstr "июня"
+
+msgid "July"
+msgstr "июля"
+
+msgid "August"
+msgstr "августа"
+
+msgid "September"
+msgstr "сентября"
+
+msgid "October"
+msgstr "октября"
+
+msgid "November"
+msgstr "ноября"
+
+msgid "December"
+msgstr "декабря"
+
+msgid "The whole picture"
+msgstr "Вся картина"
+
+msgid "Stalled"
+msgstr "Стоит"
+
+msgid "Cooling down"
+msgstr "Остывает"
+
+msgid "Gone cold"
+msgstr "Остыла"
+
+msgid "Moving"
+msgstr "Движется"
+
+msgid "Completed"
+msgstr "Завершено"
+
+msgid "No tasks yet"
+msgstr "Задач пока нет"
+
+msgid "List"
+msgstr "Список"
+
+msgid "Graph"
+msgstr "Граф"
+
+msgid "Not linked yet"
+msgstr "Пока вне связей"
+
+msgid "Solid arrow: can't finish before the task it points at"
+msgstr "Сплошная стрелка: не завершить раньше задачи, куда она указывает"
+
+msgid "Dashed arrow: points at the task whose result this one uses"
+msgstr "Пунктирная стрелка: указывает на задачу, чей результат здесь пригодится"
+
+msgid "Watch"
+msgstr "Наблюдать"
+
+msgid "You're watching now — the task is in your Watching list"
+msgstr "Вы наблюдаете — задача в «Наблюдаю»"
+
+msgid "You're already working in this task."
+msgstr "Вы уже работаете в этой задаче."
+
+msgid "You're already in this task."
+msgstr "Вы уже в этой задаче."
+
+msgid "Edit"
+msgstr "Править"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Add a description…"
+msgstr "Добавить описание…"
+
+msgid "Link…"
+msgstr "Связать…"
+
+msgid "Link"
+msgstr "Связать"
+
+msgid "Remove the link"
+msgstr "Убрать связь"
+
+msgid "Nothing to link with yet."
+msgstr "Пока не с чем связывать."
+
+msgid "This one can't finish before the chosen task"
+msgstr "Эта не завершится раньше выбранной"
+
+msgid "The chosen task can't finish before this one"
+msgstr "Выбранная не завершится раньше этой"
+
+msgid "The chosen task's result feeds this one"
+msgstr "Результат выбранной — вход для этой"
+
+msgid "This one's result feeds the chosen task"
+msgstr "Результат этой — вход для выбранной"
+
+msgid "Log in"
+msgstr "Войти"
+
+msgid "Confirm it's you to continue."
+msgstr "Подтвердите, что это вы, чтобы продолжить."
+
+msgid "First time here?"
+msgstr "Впервые здесь?"
+
+msgid "Create an account"
+msgstr "Создать аккаунт"
+
+msgid "You are running the local mail adapter."
+msgstr "Работает локальный почтовый адаптер."
+
+msgid "To see sent emails, visit"
+msgstr "Отправленные письма можно увидеть здесь:"
+
+msgid "the mailbox page"
+msgstr "почтовый ящик"
+
+msgid "Email me a sign-in link"
+msgstr "Прислать ссылку для входа"
+
+msgid "or"
+msgstr "или"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Log in and stay logged in"
+msgstr "Войти и оставаться в системе"
+
+msgid "Log in only this time"
+msgstr "Войти только на этот раз"
+
+msgid "If this address is on the list, a sign-in link is on its way."
+msgstr "Если этот адрес есть в списке, ссылка для входа уже в пути."
+
+msgid "Already have an account?"
+msgstr "Уже есть аккаунт?"
+
+msgid "Creating…"
+msgstr "Создаём…"
+
+msgid "A confirmation email went to %{email} — the link inside finishes the registration."
+msgstr "Письмо с подтверждением ушло на %{email} — ссылка в нём завершает регистрацию."
+
+msgid "Welcome, %{email}"
+msgstr "Добро пожаловать, %{email}"
+
+msgid "Confirm and stay logged in"
+msgstr "Подтвердить и оставаться в системе"
+
+msgid "Confirm and log in only this time"
+msgstr "Подтвердить и войти только на этот раз"
+
+msgid "Confirming…"
+msgstr "Подтверждаем…"
+
+msgid "Logging in…"
+msgstr "Входим…"
+
+msgid "Keep me logged in on this device"
+msgstr "Оставаться в системе на этом устройстве"
+
+msgid "Tip: if you prefer passwords, you can set one in your settings."
+msgstr "Подсказка: если удобнее с паролем, его можно задать в настройках."
+
+msgid "This sign-in link has already been used or expired — request a new one."
+msgstr "Эта ссылка уже использована или устарела — запросите новую."
+
+msgid "Your settings"
+msgstr "Ваши настройки"
+
+msgid "Your name, email and password"
+msgstr "Имя, email и пароль"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "How your name appears on boards and invitations"
+msgstr "Так вас будут видеть на досках и в приглашениях"
+
+msgid "Saving…"
+msgstr "Сохраняем…"
+
+msgid "Changing…"
+msgstr "Меняем…"
+
+msgid "Change email"
+msgstr "Сменить email"
+
+msgid "New password"
+msgstr "Новый пароль"
+
+msgid "Confirm new password"
+msgstr "Повторите новый пароль"
+
+msgid "Email changed."
+msgstr "Email изменён."
+
+msgid "This confirmation link has already been used or expired."
+msgstr "Эта ссылка уже использована или устарела."
+
+msgid "Name saved."
+msgstr "Имя сохранено."
+
+msgid "A confirmation link went to the new address."
+msgstr "Ссылка для подтверждения ушла на новый адрес."
+
+msgid "Account confirmed — welcome!"
+msgstr "Аккаунт подтверждён — добро пожаловать!"
+
+msgid "Welcome back!"
+msgstr "С возвращением!"
+
+msgid "That email and password don't match."
+msgstr "Эта пара email и пароля не совпадает."
+
+msgid "Password saved."
+msgstr "Пароль сохранён."
+
+msgid "Signed out."
+msgstr "Вы вышли."
+
+msgid "Please log in first."
+msgstr "Сначала войдите."
+
+msgid "Sponte: your sign-in link"
+msgstr "Sponte: ссылка для входа"
+
+msgid "Sponte: confirm your account"
+msgstr "Sponte: подтвердите аккаунт"
+
+msgid "Sponte: confirm your new email"
+msgstr "Sponte: подтвердите новый адрес"
+
+msgid "Hi %{email},"
+msgstr "Здравствуйте, %{email}!"
+
+msgid "Log in with one click:"
+msgstr "Войти одним кликом:"
+
+msgid "Confirm your account with one click:"
+msgstr "Подтвердите аккаунт одним кликом:"
+
+msgid "Confirm your new address with one click:"
+msgstr "Подтвердите новый адрес одним кликом:"
+
+msgid "Didn't request this? Just ignore the email."
+msgstr "Не запрашивали это письмо? Просто проигнорируйте его."
+
+msgid "We can't find the internet"
+msgstr "Нет связи с интернетом"
+
+msgid "Attempting to reconnect"
+msgstr "Пытаемся переподключиться"
+
+msgid "Something went wrong!"
+msgstr "Что-то пошло не так!"
+
+msgid "I think I'll be done by…"
+msgstr "Думаю, успею к…"
+
+msgid "I no longer know"
+msgstr "Больше не знаю"
+
+msgctxt "they"
+msgid "aims to be done by %{date}"
+msgstr "рассчитывает успеть к %{date}"
+
+msgctxt "you"
+msgid "aims to be done by %{date}"
+msgstr "рассчитываете успеть к %{date}"
+
+msgctxt "they"
+msgid "no longer gives a date"
+msgstr "больше не называет дату"
+
+msgctxt "you"
+msgid "no longer gives a date"
+msgstr "больше не называете дату"
+
+msgid "said today"
+msgstr "сказано сегодня"
+
+msgid "said %{count} day ago"
+msgid_plural "said %{count} days ago"
+msgstr[0] "сказано %{count} день назад"
+msgstr[1] "сказано %{count} дня назад"
+msgstr[2] "сказано %{count} дней назад"
+
+msgid "%{count} aims to finish their part by %{date}"
+msgid_plural "%{count} aim to finish their parts by %{date}"
+msgstr[0] "%{count} рассчитывает закончить свою часть к %{date}"
+msgstr[1] "%{count} рассчитывают закончить свои части к %{date}"
+msgstr[2] "%{count} рассчитывают закончить свои части к %{date}"
+
+msgid "%{count} without an estimate"
+msgid_plural "%{count} without an estimate"
+msgstr[0] "%{count} без оценки"
+msgstr[1] "%{count} без оценки"
+msgstr[2] "%{count} без оценки"
+
+msgid "That day is already behind — name one ahead."
+msgstr "Этот день уже позади — назовите день впереди."
+
+msgid "There is no estimate to withdraw."
+msgstr "Оценки и так нет."
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Log out"
+msgstr "Выйти"
+
+msgid "Sponte: %{name} invites you into a task"
+msgstr "Sponte: %{name} приглашает вас в задачу"
+
+msgid "Sponte: %{name} is waiting for you"
+msgstr "Sponte: %{name} ждёт вас"
+
+# -- Circles (task 022) ------------------------------------------------------
+
+msgid "Circles"
+msgstr "Круги"
+
+msgid "← Circles"
+msgstr "← Круги"
+
+msgid "New circle…"
+msgstr "Новый круг…"
+
+msgid "A circle is who you let see how your work is going — always by consent."
+msgstr "Круг — это те, кому вы позволяете видеть, как идёт ваша работа. Всегда по согласию."
+
+msgid "The circle's name"
+msgstr "Название круга"
+
+msgid "What this circle is for — people read this before agreeing"
+msgstr "Для чего этот круг — люди прочитают это перед согласием"
+
+msgid "Asked into a circle"
+msgstr "Зовут в круг"
+
+msgid "No one is asking you into a circle"
+msgstr "В круг вас никто не зовёт"
+
+msgid "%{name} asks you into a circle"
+msgstr "%{name} зовёт вас в круг"
+
+msgid "Enter the circle…"
+msgstr "Войти в круг…"
+
+msgid "You allow %{name} to see what you're busy with — which tasks you are in and whether they are moving — and to enter your tasks, each time with a mandatory reason. Every such entry is visible to you and to everyone in the task. Leaving the circle stops this, but tasks already entered this way stay visible to %{name} for good."
+msgstr "Вы позволяете %{name} видеть, чем вы заняты — в каких задачах вы состоите и движутся ли они, — и входить в ваши задачи, каждый раз с обязательной причиной. Каждый такой вход виден вам и всем причастным к задаче. Выход из круга это прекращает, но задачи, куда вход уже состоялся, остаются видимыми %{name} навсегда."
+
+msgid "Both work from the moment you agree."
+msgstr "И то и другое работает с момента вашего согласия."
+
+msgid "Agree and enter the circle"
+msgstr "Согласиться и войти в круг"
+
+msgid "Circles you hold"
+msgstr "Круги, которые вы держите"
+
+msgid "You don't hold any circles"
+msgstr "Вы не держите ни одного круга"
+
+msgid "Circles you're in"
+msgstr "Круги, в которых вы состоите"
+
+msgid "You're not in any circle"
+msgstr "Вы не состоите ни в одном круге"
+
+msgid "Held by %{name}"
+msgstr "Держит %{name}"
+
+msgid "You hold this circle"
+msgstr "Этот круг держите вы"
+
+msgid "holds the circle"
+msgstr "держит круг"
+
+msgid "Who is in the circle"
+msgstr "Кто в кругу"
+
+msgid "Leave the circle"
+msgstr "Выйти из круга"
+
+msgid "You're in the circle now"
+msgstr "Теперь вы в кругу"
+
+msgid "You left the circle — the holder will see that"
+msgstr "Вы вышли из круга — тот, кто его держит, это увидит"
+
+msgid "Being in a circle changes nothing in your tasks — it only lets the holder see how you're doing."
+msgstr "Круг ничего не меняет в ваших задачах — он лишь позволяет держащему его видеть, как у вас идут дела."
+
+msgid "in the circle"
+msgstr "в кругу"
+
+msgid "no longer in the circle"
+msgstr "больше не в кругу"
+
+msgctxt "circle"
+msgid "entered the circle"
+msgstr "входит в круг"
+
+msgctxt "circle"
+msgid "declined the invitation"
+msgstr "отклоняет приглашение"
+
+msgctxt "circle"
+msgid "left the circle"
+msgstr "выходит из круга"
+
+msgid "This person is already in the circle."
+msgstr "Этот человек уже в кругу."
+
+msgid "This person already has an invitation to answer."
+msgstr "У этого человека уже есть приглашение без ответа."
+
+msgid "You can't do this in the circle right now."
+msgstr "Сейчас в этом круге вам это действие недоступно."
+
+msgid "Someone just changed the circle. Take a look and try again."
+msgstr "Кто-то только что изменил круг. Взгляните и попробуйте ещё раз."
+
+msgid "Sponte: %{name} asks you into a circle"
+msgstr "Sponte: %{name} зовёт вас в круг"
+
+msgid "Answer on the circles page: %{url}"
+msgstr "Ответить можно на странице кругов: %{url}"
+
+msgid "In your circles:"
+msgstr "В ваших кругах:"
+
+msgid "You're asked into a circle"
+msgid_plural "You're asked into %{count} circles"
+msgstr[0] "Вас зовут в %{count} круг"
+msgstr[1] "Вас зовут в %{count} круга"
+msgstr[2] "Вас зовут в %{count} кругов"
+
+# -- Lens (task 023) ---------------------------------------------------------
+
+msgid "What the circle is busy with"
+msgstr "Чем занят круг"
+
+msgid "a task you're not in"
+msgstr "задача, к которой вы не причастны"
+
+msgid "standing"
+msgstr "стоит"
+
+msgid "in %{count} task"
+msgid_plural "in %{count} tasks"
+msgstr[0] "в %{count} задаче"
+msgstr[1] "в %{count} задачах"
+msgstr[2] "в %{count} задачах"
+
+msgid "isn't working in any task right now"
+msgstr "сейчас не работает ни в одной задаче"
+
+# -- Reasoned entry (task 024) -----------------------------------------------
+
+msgid "Open to yourself…"
+msgstr "Открыть себе…"
+
+msgid "Open to yourself"
+msgstr "Открыть себе"
+
+msgid "You are opening to yourself a task you're not in — by right of your circle."
+msgstr "Вы открываете себе задачу, к которой не причастны, — по праву вашего круга."
+
+msgid "The title and content will become visible to you — for good. The act will appear in the task's history with your reason, visible to everyone involved. You will become a watcher; working in the task is a separate step."
+msgstr "Заголовок и содержание станут видны вам — навсегда. Акт появится в истории задачи с вашей причиной и будет виден всем причастным. Вы станете наблюдателем; работа в задаче — отдельный шаг."
+
+msgid "Why are you opening it? Everyone involved will read this"
+msgstr "Зачем открываете? Это прочитают все причастные"
+
+msgid "A reason is required."
+msgstr "Причина обязательна."
+
+msgctxt "they"
+msgid "opened the task by right of the circle"
+msgstr "открывает себе задачу по праву круга"
+
+msgctxt "you"
+msgid "opened the task by right of the circle"
+msgstr "открываете себе задачу по праву круга"
+
+msgctxt "they"
+msgid "opened the task by circle right: %{reason}"
+msgstr "открывает себе задачу по праву круга: %{reason}"
+
+msgctxt "you"
+msgid "opened the task by circle right: %{reason}"
+msgstr "открываете себе задачу по праву круга: %{reason}"

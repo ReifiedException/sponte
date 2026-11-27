@@ -1,0 +1,9 @@
+{
+  "name": "sponte-screenshots",
+  "private": true,
+  "description": "Regenerates the README screenshots (task 042). Run ./run.sh.",
+  "type": "module",
+  "dependencies": {
+    "playwright": "1.65.1"
+  }
+}

@@ -1,0 +1,27 @@
+# Authoritative copy (policy §9.2). Live copy: /etc/systemd/system/sponte.service
+# Applying it to the host is a deliberate root action:
+#   cp infra/sponte.service /etc/systemd/system/ && systemctl daemon-reload
+# No runtime version is hardcoded here (§8.1.3): the release under
+# `current/` bundles its own ERTS, built from the repository's .tool-versions.
+
+[Unit]
+Description=Sponte (Phoenix release)
+Wants=network-online.target
+After=network-online.target postgresql.service
+
+[Service]
+Type=exec
+User=sponte
+Group=sponte
+WorkingDirectory=/home/sponte
+EnvironmentFile=/home/sponte/sponte.env
+ExecStart=/home/sponte/current/bin/sponte start
+# No ExecStop: Erlang distribution is off (rel/env.sh.eex), so
+# `bin/sponte stop` cannot reach the node. systemd stops it with SIGTERM,
+# which the BEAM handles as an orderly shutdown (task 033).
+Restart=on-failure
+RestartSec=5
+SyslogIdentifier=sponte
+
+[Install]
+WantedBy=multi-user.target

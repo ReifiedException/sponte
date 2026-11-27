@@ -1,0 +1,38 @@
+# Ukrainian changeset error phrases that reach the UI (013, 016).
+msgid ""
+msgstr ""
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "registration is closed: this address is not on the list"
+msgstr "реєстрацію закрито: цієї адреси немає у списку"
+
+msgid "did not change"
+msgstr "не змінився"
+
+msgid "must have the @ sign and no spaces"
+msgstr "має містити @ і не містити пробілів"
+
+msgid "has already been taken"
+msgstr "вже зайнятий"
+
+msgid "can't be blank"
+msgstr "не може бути порожнім"
+
+msgid "does not match password"
+msgstr "не збігається з паролем"
+
+msgid "is invalid"
+msgstr "недійсне значення"
+
+msgid "should be at least %{count} character(s)"
+msgid_plural "should be at least %{count} character(s)"
+msgstr[0] "має бути щонайменше %{count} символ"
+msgstr[1] "має бути щонайменше %{count} символи"
+msgstr[2] "має бути щонайменше %{count} символів"
+
+msgid "should be at most %{count} character(s)"
+msgid_plural "should be at most %{count} character(s)"
+msgstr[0] "має бути щонайбільше %{count} символ"
+msgstr[1] "має бути щонайбільше %{count} символи"
+msgstr[2] "має бути щонайбільше %{count} символів"

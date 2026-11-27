@@ -1,0 +1,16 @@
+[
+  exit: "low",
+  format: "txt",
+  only: [],
+  include_mix_tasks: false,
+  include_scripts: false,
+  out: nil,
+  private: false,
+  router: nil,
+  # Honors only targeted `# sobelow_skip [...]` comments in the code;
+  # there is no `.sobelow-skips` file and none may be committed.
+  skip: true,
+  summary: false,
+  threshold: :low,
+  verbose: true
+]

@@ -1,0 +1,4 @@
+# Authoritative copy (policy §9.2). Live copy: /etc/sudoers.d/sponte (0440, root:root).
+# The deploy user may restart exactly one service and nothing else.
+# Install: cp infra/sudoers-sponte /etc/sudoers.d/sponte && chmod 0440 /etc/sudoers.d/sponte
+sponte ALL=(root) NOPASSWD: /usr/bin/systemctl restart sponte.service

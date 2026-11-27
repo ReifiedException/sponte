@@ -1,0 +1,38 @@
+# Russian changeset error phrases that reach the UI (013, 016).
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "registration is closed: this address is not on the list"
+msgstr "регистрация закрыта: этого адреса нет в списке"
+
+msgid "did not change"
+msgstr "не изменился"
+
+msgid "must have the @ sign and no spaces"
+msgstr "должен содержать @ и не содержать пробелов"
+
+msgid "has already been taken"
+msgstr "уже занят"
+
+msgid "can't be blank"
+msgstr "не может быть пустым"
+
+msgid "does not match password"
+msgstr "не совпадает с паролем"
+
+msgid "is invalid"
+msgstr "недопустимое значение"
+
+msgid "should be at least %{count} character(s)"
+msgid_plural "should be at least %{count} character(s)"
+msgstr[0] "должно быть не меньше %{count} символа"
+msgstr[1] "должно быть не меньше %{count} символов"
+msgstr[2] "должно быть не меньше %{count} символов"
+
+msgid "should be at most %{count} character(s)"
+msgid_plural "should be at most %{count} character(s)"
+msgstr[0] "должно быть не больше %{count} символа"
+msgstr[1] "должно быть не больше %{count} символов"
+msgstr[2] "должно быть не больше %{count} символов"

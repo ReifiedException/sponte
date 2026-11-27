@@ -1,0 +1,4 @@
+# Authoritative copy (policy §9.2). Live copy: /etc/caddy/Caddyfile
+sponte.example.com {
+	reverse_proxy 127.0.0.1:4000
+}
